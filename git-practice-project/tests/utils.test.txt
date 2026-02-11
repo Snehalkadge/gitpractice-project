@@ -1,0 +1,4 @@
+
+# Manual test checklist (placeholder)
+- [ ] add(2, 3) === 5
+- [ ] greet('World') === 'Hello, World!'
